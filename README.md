@@ -2,8 +2,9 @@
 
 **Fine-tuning [`laya-multilingual`](https://huggingface.co/convaiinnovations/laya) (322M) for structured policy & workflow compliance: zero-shot diagnostics, contrastive quad synthesis, prose-shortcut traps, and atomic per-clause decomposition.**
 
+- **GitHub Repository:** [`seeyonai/laya-atomic-policy`](https://github.com/seeyonai/laya-atomic-policy)
 - **Weights on Hugging Face:** [`SeeyonAI/laya-multilingual-atomic-policy-zh`](https://huggingface.co/SeeyonAI/laya-multilingual-atomic-policy-zh)
-- **Full Engineering Field Guide:** [`docs/FIELD_GUIDE.md`](docs/FIELD_GUIDE.md)
+- **Full Engineering Field Guide:** [`docs/FIELD_GUIDE.md`](https://github.com/seeyonai/laya-atomic-policy/blob/main/docs/FIELD_GUIDE.md)
 - **License:** Apache 2.0
 
 ---

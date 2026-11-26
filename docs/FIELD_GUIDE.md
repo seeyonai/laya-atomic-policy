@@ -2,6 +2,9 @@
 
 *An Engineering Field Guide to Training Non-Autoregressive Decision Models for Enterprise Workflows*
 
+- **Code, Benchmark & Scripts (GitHub):** [https://github.com/seeyonai/laya-atomic-policy](https://github.com/seeyonai/laya-atomic-policy)
+- **Fine-Tuned Weights (Hugging Face):** [https://huggingface.co/SeeyonAI/laya-multilingual-atomic-policy-zh](https://huggingface.co/SeeyonAI/laya-multilingual-atomic-policy-zh)
+
 ---
 
 ## 1. Why Use a Decision Model Instead of an LLM?
